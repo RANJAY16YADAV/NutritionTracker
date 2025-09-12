@@ -54,10 +54,10 @@ export const CameraCapture: React.FC<CameraCaptureProps> = ({ onImageCapture, is
           
           <div>
             <h3 className="text-lg font-semibold text-gray-900 mb-2">
-              {isAnalyzing ? '🤖 Analyzing with Perplexity AI...' : '📸 Capture your meal'}
+              {isAnalyzing ? '🤖 Analyzing with AI...' : '📸 Capture your meal'}
             </h3>
             <p className="text-sm text-gray-600">
-              {isAnalyzing ? 'AI is identifying your food and calculating nutrition...' : 'Take a photo and let Perplexity AI analyze the nutrition instantly'}
+              {isAnalyzing ? 'AI is identifying your food and calculating nutrition...' : 'Take a photo and let AI analyze the nutrition instantly'}
             </p>
           </div>
 

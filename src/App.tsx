@@ -122,7 +122,7 @@ function App() {
           </div>
           <div>
             <h1 className="text-3xl font-bold text-white mb-2 drop-shadow-lg">NutriTrack AI</h1>
-            <p className="text-white/90 text-sm mb-4">Powered by Perplexity AI</p>
+            <p className="text-white/90 text-sm mb-4">Powered by AI</p>
             <div className="flex items-center justify-center gap-2">
               <div className="w-3 h-3 bg-white rounded-full animate-bounce"></div>
               <div className="w-3 h-3 bg-white rounded-full animate-bounce" style={{ animationDelay: '0.1s' }}></div>
